@@ -67,15 +67,15 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6 text-primaryAccent" />,
       title: "Email",
-      value: "manyagarg12344@gmail.com",
-      link: "mailto:manyagarg12344@gmail.com",
+      value: "manyag514@gmail.com",
+      link: "mailto:manyag514@gmail.com",
       action: "Send an email"
     },
     {
       icon: <Linkedin className="w-6 h-6 text-secondaryAccent" />,
       title: "LinkedIn",
       value: "Manya Garg",
-      link: "https://linkedin.com",
+      link: "https://www.linkedin.com/in/manya-garg-177a4a293/",
       action: "Connect on LinkedIn"
     },
     {

@@ -22,7 +22,7 @@ const Footer = () => {
             </div>
             <div>
               <span className="text-lg font-bold text-white tracking-wider">MANYA GARG</span>
-              <p className="text-xs text-textSecondary">Software Developer Portfolio</p>
+              <p className="text-xs text-textSecondary">Portfolio</p>
             </div>
           </div>
 
@@ -38,7 +38,7 @@ const Footer = () => {
               <Github className="w-4 h-4" />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/manya-garg-177a4a293/"
               target="_blank"
               rel="noreferrer"
               className="p-2.5 rounded-full bg-cardBg hover:bg-primaryAccent/20 hover:text-primaryAccent border border-white/10 transition-all hover:scale-110"
@@ -47,7 +47,7 @@ const Footer = () => {
               <Linkedin className="w-4 h-4" />
             </a>
             <a
-              href="mailto:manyagarg12344@gmail.com"
+              href="mailto:manyag514@gmail.com"
               className="p-2.5 rounded-full bg-cardBg hover:bg-primaryAccent/20 hover:text-primaryAccent border border-white/10 transition-all hover:scale-110"
               aria-label="Email Manya Garg"
             >
@@ -69,7 +69,7 @@ const Footer = () => {
 
         {/* Bottom Copyright */}
         <div className="pt-8 text-center flex flex-col sm:flex-row items-center justify-between text-xs text-textSecondary gap-4">
-          <p>© {new Date().getFullYear()} Manya Garg. All rights reserved.</p>
+          <p> Manya Garg.</p>
           <p className="flex items-center gap-1.5">
             Designed & Built with <Heart className="w-3.5 h-3.5 text-secondaryAccent fill-secondaryAccent" /> for Product Companies.
           </p>
