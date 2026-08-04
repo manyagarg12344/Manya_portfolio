@@ -182,7 +182,7 @@ const Hero = () => {
 
               <div className="space-y-1">
                 <h3 className="text-lg font-bold text-textPrimary">Manya Garg</h3>
-                <p className="text-xs text-textSecondary font-medium">B.Tech Computer Science (Graduating 2026)</p>
+                <p className="text-xs text-textSecondary font-medium">B.Tech Computer Science (Graduating 2027)</p>
               </div>
 
               <div className="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-textSecondary">
@@ -199,18 +199,18 @@ const Hero = () => {
 
         {/* Scroll indicator */}
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.4, duration: 0.6 }}
-          className="hidden md:flex flex-col items-center gap-2 absolute left-1/2 -translate-x-1/2 -bottom-4 text-textMuted"
+          // initial={{ opacity: 0 }}
+          // animate={{ opacity: 1 }}
+          // transition={{ delay: 1.4, duration: 0.6 }}
+          // className="hidden md:flex flex-col items-center gap-2 absolute left-1/2 -translate-x-1/2 -bottom-4 text-textMuted"
         >
-          <span className="text-[10px] uppercase tracking-[0.2em]">Scroll</span>
+          {/* <span className="text-[10px] uppercase tracking-[0.2em]">Scroll</span> */}
           <motion.div
-            animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut' }}
-            className="w-5 h-8 rounded-full border border-white/20 flex justify-center pt-1.5"
+            // animate={{ y: [0, 8, 0] }}
+            // transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut' }}
+            // className="w-5 h-8 rounded-full border border-white/20 flex justify-center pt-1.5"
           >
-            <span className="w-1 h-1.5 rounded-full bg-secondaryAccent" />
+            {/* <span className="w-1 h-1.5 rounded-full bg-secondaryAccent" /> */}
           </motion.div>
         </motion.div>
       </div>
